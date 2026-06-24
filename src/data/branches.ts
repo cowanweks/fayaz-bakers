@@ -26,6 +26,7 @@ export const regions: Region[] = [
   { id: "likoni", name: "Likoni", branchId: "lebanon" },
   { id: "kisauni", name: "Kisauni", branchId: "bamburi" },
   { id: "mvita", name: "Mvita", branchId: "lebanon" },
+  { id: "mvita", name: "Mvita", branchId: "lebanon" },
   { id: "changamwe", name: "Changamwe", branchId: "lebanon" },
 ];
 
@@ -49,6 +50,17 @@ export const branches: Branch[] = [
     whatsapp: "+254722987654",
     hours: "Mon - Sat: 6:30 AM - 8:30 PM\nSunday: 7:00 AM - 7:00 PM",
     image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800",
+  },
+  {
+    id: "cowan",
+    name: "Fayaz Bakers - Cowan Shop",
+    address: "Cowan Luthuli Road, Near Bamburi Shopping Centre, Mombasa",
+    phone: ["+254 768 676 944", "+254 790 407 037"],
+    email: "cowanweks@fayazbakers.co.ke",
+    whatsapp: "+254768676944",
+    hours: "Mon - Sat: 6:30 AM - 8:30 PM\nSunday: 7:00 AM - 7:00 PM",
+    image:
+      "https://images.unsplash.com/photo-1763310100020-87988ddf2a27?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxN3x8fGVufDB8fHx8fA%3D%3D",
   },
 ];
 
